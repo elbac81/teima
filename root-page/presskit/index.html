@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Press kit da Teima. Enquanto houver campos «a preencher», fica fora dos motores de busca. -->
+  <meta name="robots" content="noindex" />
+  <title>Press kit — Teima</title>
+  <meta name="description" content="Press kit da Teima, banda de Fafe com originais em português: biografia, formação, músicas, concertos, logótipos e contactos." />
+  <meta property="og:title" content="Teima — Press kit" />
+  <meta property="og:image" content="https://teima.space/presskit/teima-logo-fundo-preto.jpg" />
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/favicon-180.png">
+  <link rel="stylesheet" href="/site.css?v=__BUILD__">
+  <style>
+    /* Folha própria do press kit: coluna larga, secções com título dourado, versão A4 para imprimir */
+    .pk { max-width: 860px; margin: 0 auto; padding: 96px 24px 80px; }
+    .pk-capa { text-align: center; padding: 20px 0 36px; border-bottom: 1px solid var(--panel-border); }
+    .pk-capa img { width: 100%; max-width: 420px; height: auto; }
+    .pk-capa .eyebrow { display: block; margin-top: 22px; font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); }
+    .pk-capa .lema { margin: 10px 0 0; font-size: 18px; color: var(--text); }
+    .pk-acoes { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 22px; }
+    .pk-btn { font: inherit; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--gold);
+      background: none; border: 1px solid rgba(232,195,74,.45); border-radius: 999px; padding: 9px 16px; text-decoration: none; cursor: pointer; }
+    .pk-btn:hover { background: rgba(232,195,74,.08); border-color: var(--gold); }
+
+    .pk section { padding: 34px 0; border-bottom: 1px solid var(--panel-border); }
+    .pk h2 { font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); margin: 0 0 16px; }
+    .pk p { line-height: 1.7; margin: 0 0 12px; color: var(--text); }
+    .pk .dim { color: var(--text-dim); font-size: 14px; }
+
+    .pk-factos { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 18px; }
+    .pk-facto { background: var(--panel); border: 1px solid var(--panel-border); border-radius: 10px; padding: 12px 14px; }
+    .pk-facto b { display: block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-dim); font-weight: 600; margin-bottom: 4px; }
+
+    .pk-membros { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+    .pk-membros div { background: var(--panel); border: 1px solid var(--panel-border); border-radius: 10px; padding: 14px; }
+    .pk-membros span { display: block; color: var(--text-dim); font-size: 13px; margin-top: 3px; }
+
+    .pk-musicas { columns: 2; column-gap: 32px; padding: 0; margin: 0; list-style: none; counter-reset: m; }
+    .pk-musicas li { counter-increment: m; padding: 7px 0; border-bottom: 1px dashed var(--panel-border); break-inside: avoid; }
+    .pk-musicas li::before { content: counter(m, decimal-leading-zero); color: var(--gold); font-size: 12px; margin-right: 12px; font-variant-numeric: tabular-nums; }
+
+    .pk-lista { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+    .pk-lista li { display: flex; gap: 14px; align-items: baseline; background: var(--panel); border: 1px solid var(--panel-border); border-radius: 10px; padding: 12px 14px; }
+    .pk-lista .q { color: var(--gold); font-weight: 700; min-width: 92px; font-size: 14px; }
+
+    .pk-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; }
+    .pk-links a { display: block; background: var(--panel); border: 1px solid var(--panel-border); border-radius: 10px; padding: 12px 14px; text-decoration: none; }
+    .pk-links a:hover { border-color: rgba(232,195,74,.6); }
+    .pk-links small { display: block; color: var(--text-dim); font-size: 12px; margin-top: 2px; word-break: break-all; }
+
+    .pk-logos { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+    .pk-logo { border: 1px solid var(--panel-border); border-radius: 10px; overflow: hidden; }
+    .pk-logo .amostra { padding: 26px; display: flex; align-items: center; justify-content: center; min-height: 140px; }
+    .pk-logo .amostra img { max-width: 100%; max-height: 90px; }
+    .pk-logo .xadrez { background: repeating-conic-gradient(#2a2a2a 0 25%, #1a1a1a 0 50%) 0 0 / 18px 18px; }
+    .pk-logo .info { padding: 10px 14px; background: var(--panel); display: flex; justify-content: space-between; gap: 10px; align-items: center; font-size: 13px; }
+    .pk-logo .info a { color: var(--gold); font-weight: 600; text-decoration: none; white-space: nowrap; }
+    .pk-cores { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+    .pk-cor { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-dim); }
+    .pk-cor i { width: 22px; height: 22px; border-radius: 6px; border: 1px solid var(--panel-border); }
+
+    /* Campos ainda por preencher pela banda */
+    .falta { color: #f0b429; border: 1px dashed rgba(240,180,41,.6); border-radius: 6px; padding: 1px 7px; background: rgba(240,180,41,.06); font-size: .95em; }
+
+    .pk-rodape { text-align: center; padding-top: 30px; color: var(--text-dim); font-size: 12px; }
+
+    /* Impressão / PDF: fundo branco, sem navegação, A4 */
+    @media print {
+      @page { size: A4; margin: 14mm 14mm; }
+      :root { --text: #111; --text-dim: #555; --panel: #fff; --panel-border: #ccc; --gold: #8a6d00; }
+      body { background: #fff !important; color: #111; }
+      .topbar-actions, .page-home-link, .pk-acoes, .so-ecra { display: none !important; }
+      .pk { padding: 0; max-width: none; }
+      .pk-capa { padding: 0 0 16px; }
+      .pk-capa .logo-capa { background: #000; padding: 14px 22px; border-radius: 8px; max-width: 300px; }
+      .pk section { padding: 16px 0; break-inside: avoid; }
+      .pk-membros { grid-template-columns: repeat(4, 1fr); }
+      .pk-logo .amostra { background: #000 !important; min-height: 80px; padding: 14px; }
+      .pk-logo .amostra img { max-height: 50px; }
+      a { color: #111 !important; }
+      .falta { color: #8a5a00; }
+    }
+  </style>
+</head>
+<body>
+  <a class="page-home-link" href="/" aria-label="Teima — início">
+    <img src="/teima_logo.png" alt="TEIMA">
+  </a>
+
+  <div class="topbar-actions">
+    <nav class="nav-links">
+      <a href="/socials/">Socials</a>
+      <a href="/musica/">Música</a>
+      <a href="/videos/">Vídeos</a>
+      <a href="/sobre/">Sobre/Contactos</a>
+    </nav>
+    <details class="nav-toggle">
+      <summary aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+      </summary>
+      <div class="nav-panel">
+        <a href="/socials/">Socials</a>
+        <a href="/musica/">Música</a>
+        <a href="/videos/">Vídeos</a>
+        <a href="/sobre/">Sobre/Contactos</a>
+      </div>
+    </details>
+  </div>
+
+  <main class="pk">
+    <header class="pk-capa">
+      <img class="logo-capa" src="teima-logo-transparente.png" alt="TEIMA">
+      <span class="eyebrow">Press kit</span>
+      <p class="lema">Banda de Fafe · originais cantados em português</p>
+      <div class="pk-acoes">
+        <button class="pk-btn" type="button" onclick="window.print()">Imprimir / guardar PDF</button>
+        <a class="pk-btn" href="teima-logo-transparente.png" download>Logótipo (PNG)</a>
+        <a class="pk-btn" href="#contactos">Contactos</a>
+      </div>
+    </header>
+
+    <section id="bio">
+      <h2>Biografia</h2>
+      <p>A Teima é uma banda de Fafe que escreve e canta as suas próprias músicas em português. O repertório é feito de originais, de «Frequência» a «Linhas Tortas».</p>
+      <p>Em julho de 2024 subiu ao palco do <strong>Santo Rock</strong>, o festival de Santo Ovídio, em Fafe, na noite de sábado, ao lado de Cabeças de Gado (Matosinhos) e Dead Club (Lisboa).</p>
+      <p><span class="falta">a preencher: ano de formação, como começou, influências e o que vem a seguir (gravações, lançamentos)</span></p>
+
+      <div class="pk-factos">
+        <div class="pk-facto"><b>Origem</b>Fafe, Portugal</div>
+        <div class="pk-facto"><b>Género</b>Rock <span class="falta">confirmar</span></div>
+        <div class="pk-facto"><b>Língua</b>Português</div>
+        <div class="pk-facto"><b>Formação</b><span class="falta">ano</span></div>
+      </div>
+    </section>
+
+    <section id="formacao">
+      <h2>Formação</h2>
+      <div class="pk-membros">
+        <div><span class="falta">Nome</span><span class="falta">instrumento</span></div>
+        <div><span class="falta">Nome</span><span class="falta">instrumento</span></div>
+        <div><span class="falta">Nome</span><span class="falta">instrumento</span></div>
+        <div><span class="falta">Nome</span><span class="falta">instrumento</span></div>
+      </div>
+      <p class="dim" style="margin-top:12px">Nomes e instrumentos de cada músico a preencher pela banda.</p>
+    </section>
+
+    <section id="musicas">
+      <h2>Repertório original</h2>
+      <ol class="pk-musicas">
+        <li>Frequência</li>
+        <li>História Invertida</li>
+        <li>Palhaço</li>
+        <li>Lixo</li>
+        <li>Bula</li>
+        <li>Nado</li>
+        <li>Repetidos</li>
+        <li>Linhas Tortas</li>
+        <li>Mal</li>
+        <li>Labirinto</li>
+        <li>Acasa</li>
+      </ol>
+      <p class="dim" style="margin-top:14px">Concerto completo: <span class="falta">duração do alinhamento (ex.: 45–60 min)</span></p>
+    </section>
+
+    <section id="ao-vivo">
+      <h2>Ao vivo</h2>
+      <ul class="pk-lista" id="concertos">
+        <li><span class="q">27 jul 2024</span><span>Festival Santo Rock — Santo Ovídio, Fafe</span></li>
+      </ul>
+      <p class="dim so-ecra" id="proximos-nota" style="margin-top:12px"></p>
+    </section>
+
+    <section id="ouvir">
+      <h2>Ouvir e ver</h2>
+      <div class="pk-links">
+        <a href="https://open.spotify.com/intl-pt/artist/7dySj0yYo2WCwtwBTR127B" target="_blank" rel="noopener">Spotify<small>open.spotify.com/artist/7dySj0yYo2WCwtwBTR127B</small></a>
+        <a href="https://www.youtube.com/watch?v=z9FfNLdYnr4" target="_blank" rel="noopener">Ao vivo no Santo Rock 24<small>youtube.com/watch?v=z9FfNLdYnr4</small></a>
+        <a href="https://www.youtube.com/channel/UCEGWex4VvUMhIapqwrVipgA" target="_blank" rel="noopener">YouTube<small>youtube.com/channel/UCEGWex4VvUMhIapqwrVipgA</small></a>
+        <a href="https://soundcloud.com/teimaoficial17" target="_blank" rel="noopener">SoundCloud<small>soundcloud.com/teimaoficial17</small></a>
+        <a href="https://www.instagram.com/teimaoficial/" target="_blank" rel="noopener">Instagram<small>@teimaoficial</small></a>
+        <a href="https://www.facebook.com/teimaoficial17/" target="_blank" rel="noopener">Facebook<small>facebook.com/teimaoficial17</small></a>
+        <a href="https://teima.space/" target="_blank" rel="noopener">Site<small>teima.space</small></a>
+      </div>
+    </section>
+
+    <section id="materiais">
+      <h2>Logótipo e imagem</h2>
+      <div class="pk-logos">
+        <div class="pk-logo">
+          <div class="amostra xadrez"><img src="teima-logo-transparente.png" alt=""></div>
+          <div class="info"><span>PNG transparente · 1000 × 436</span><a href="teima-logo-transparente.png" download>Descarregar</a></div>
+        </div>
+        <div class="pk-logo">
+          <div class="amostra" style="background:#000"><img src="teima-logo-fundo-preto.jpg" alt=""></div>
+          <div class="info"><span>JPG fundo preto · 2723 × 1186</span><a href="teima-logo-fundo-preto.jpg" download>Descarregar</a></div>
+        </div>
+      </div>
+      <div class="pk-cores">
+        <span class="pk-cor"><i style="background:#e8c34a"></i>Amarelo #E8C34A</span>
+        <span class="pk-cor"><i style="background:#000"></i>Preto #000000</span>
+        <span class="pk-cor"><i style="background:#f2ede0"></i>Creme #F2EDE0</span>
+      </div>
+      <p class="dim" style="margin-top:16px">Fotografias da banda em alta resolução: <span class="falta">a juntar (com o nome de quem fotografou)</span></p>
+    </section>
+
+    <section id="tecnico">
+      <h2>Ficha técnica</h2>
+      <p class="dim">Rider técnico e mapa de palco: <span class="falta">a juntar (canais, backline, monitores)</span></p>
+    </section>
+
+    <section id="contactos">
+      <h2>Contactos</h2>
+      <ul class="pk-lista">
+        <li><span class="q">Concertos</span><span class="falta">nome · telefone · email</span></li>
+        <li><span class="q">Imprensa</span><span class="falta">email</span></li>
+        <li><span class="q">Redes</span><span>Instagram @teimaoficial · Facebook teimaoficial17</span></li>
+      </ul>
+    </section>
+
+    <p class="pk-rodape">Teima · Fafe · teima.space/presskit</p>
+  </main>
+
+  <script>
+    // Junta os próximos concertos (os mesmos da página inicial) à lista «Ao vivo».
+    (function () {
+      var MESES = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+      function esc(s) { return (s || "").replace(/[&<>"']/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+      fetch("/eventos.php", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
+        var hoje = new Date().toISOString().slice(0, 10);
+        var ev = (d.eventos || []).filter(function (e) { return e.data && e.data >= hoje; })
+          .sort(function (a, b) { return a.data.localeCompare(b.data); });
+        if (!ev.length) return;
+        var ul = document.getElementById("concertos");
+        ev.forEach(function (e) {
+          var p = e.data.split("-");
+          var li = document.createElement("li");
+          li.innerHTML = '<span class="q">' + parseInt(p[2], 10) + " " + MESES[parseInt(p[1], 10) - 1] + " " + p[0] + "</span><span>" +
+            esc(e.titulo || "Concerto") + (e.local ? " — " + esc(e.local) : "") + "</span>";
+          ul.insertBefore(li, ul.firstChild);
+        });
+        document.getElementById("proximos-nota").textContent = "Os próximos concertos vêm da agenda da banda.";
+      }).catch(function () {});
+    })();
+  </script>
+</body>
+</html>
